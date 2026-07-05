@@ -5,11 +5,11 @@
 
 | Plugin             | Version applicable |
 | :----------------: | :----------------: |
-| _SomfyUnified_     | _3.5.1_            |
+| _SomfyUnified_     | _3.5.2_            |
 | _SomfyUnifiedExt1_ | _3.0.0_            |
 | _SomfyUnifiedExt2_ | _1.0.0_            |
 
-_Updated 2026 0627_
+_Updated 2026 0705_
 
 ## Presentation SomfyUnified
 Le plugin **SomfyUnified** est destiné à permettre une interface entre Jeedom et les équipements de l'écosystème Somfy.<br>
@@ -378,6 +378,7 @@ A cette date, l'inclusion des équipements suivant a été effectuée:
 |                            | zigbee:OnOffComponent                                                   |                   | 14     | 24     |
 | Pergola      	             | io:SimpleBioclimaticPergolaIOComponent                                  |                   |        |        |
 |                            | ogp:Pergola                                                             |                   |        |        |
+|                            | rts:BioclimaticPergolaRTSComponent                                      |                   |        |        |
 | Pod                        | internal:PodMiniComponent                                               |                   |        |        |
 |                            | internal:PodV2Component                                                 |                   |        |        |
 |                            | internal:PodV3Component                                                 |                   |        |        |
@@ -412,6 +413,7 @@ A cette date, l'inclusion des équipements suivant a été effectuée:
 |                            | zigbee:RollerShutterGenericComponent                                    | Profalux          | 15     | 27     |
 | Screen                     | io:VerticalInteriorBlindVeluxIOComponent                                |                   |        |        |
 |                            | ogp:Blind                                                               | Somfy             | 8      | 25     |
+|                            | rts:BlindRTSComponent                                                   |                   |        |        |
 | Shutter          	         | ogp:Shutter                                                             |                   |        |        |
 | SmokeSensor                | io:SomfySmokeIOSystemSensor                                             | Somfy             |        |        |
 | SwingingShutter            | rts:SwingingShutterRTSComponent                                         |                   |        |        |
