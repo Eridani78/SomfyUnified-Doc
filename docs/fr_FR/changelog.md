@@ -6,21 +6,28 @@
 >
 > S'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte.
 
+# 05/07/2026 - SomfyUnified - v3.5.2 beta & stable
+- Ajout équipements en BDD
+    - Pergola\rtsBioclimaticPergolaRTSComponent.2026 0630.toml (new)
+    - Screen\rtsBlindRTSComponent.2026 0630.toml (new)
+    - icons\devices\UpDownBioclimaticPergola.png (new)
+    - icons\devices\UpDownScreen.png (new)
+- Ameliorations code
 
 # 27/06/2026 - SomfyUnified - v3.5.1 beta & stable
 - Ameliorations code
 
 # 20/06/2026 - SomfyUnified - v3.5.0 beta & stable
 - Ajout équipements en BDD
-    - components\SwingingShutter\ioSwingingShutterSomfyIOComponent.2026 0504.toml (new)
-    - components\Light\ioDynamicLight.2026 0523.toml (new)
-    - omponents\OnOff\ioDynamicOutletIOComponent.2026 0523.toml (new)
+    - SwingingShutter\ioSwingingShutterSomfyIOComponent.2026 0504.toml (new)
+    - Light\ioDynamicLight.2026 0523.toml (new)
+    - OnOff\ioDynamicOutletIOComponent.2026 0523.toml (new)
 
 # 29/04/2026 - SomfyUnified - v3.4.8 beta & stable
 - Ajout équipements en BDD
-    - SomfyUnified-Data\data\cloud-api\components\ElectricitySensor\netatmoElectricEnergyConsumptionSensor.2026 0419.toml (update)
-    - SomfyUnified-Data\data\cloud-api\components\HeatingSystem\ioAtlanticElectricalHeaterWithAdjustableTemperatureSetpointIOComponent.2026 0419.toml (update)
-    - SomfyUnified-Data\data\cloud-api\components\VenetianBlind\ogpVenetianBlind.2026 0420.toml (new)
+    - ElectricitySensor\netatmoElectricEnergyConsumptionSensor.2026 0419.toml (update)
+    - HeatingSystem\ioAtlanticElectricalHeaterWithAdjustableTemperatureSetpointIOComponent.2026 0419.toml (update)
+    - VenetianBlind\ogpVenetianBlind.2026 0420.toml (new)
 - Ameliorations code
 - Ajout serveur SOMFY_EUROPE_DAIKIN
 
