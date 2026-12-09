@@ -5,19 +5,19 @@
 
 | Plugin             | Version applicable |
 | :----------------: | :----------------: |
-| _SomfyUnified_     | _3.5.2_            |
+| _SomfyUnified_     | _4.0.0_            |
 | _SomfyUnifiedExt1_ | _3.0.0_            |
 | _SomfyUnifiedExt2_ | _1.0.0_            |
 
-_Updated 2026 0705_
+_Updated 2026 1210_
 
 ## Presentation SomfyUnified
 Le plugin **SomfyUnified** est destiné à permettre une interface entre Jeedom et les équipements de l'écosystème Somfy.<br>
 Il supporte actuellement deux types d'équipements:<br>
 1) Equipements connectés nécessairement via une box/gateway compatible (TaHoma, Cozytouch, ...) (utilisent les API OverKiz)<br>
-2) Equipements connectés via WiFi Direct (+) (utilisent l'API dédiée)<br>
+2) Equipements connectés via WiFi Direct [^1] (utilisent l'API dédiée)<br>
 
-(+) _Ces équipement possèdent leur propre connexion WiFi et l'équivalent de la box/gateway est en fait intégrée à l'équipement._<br>
+[^1] _Ces équipement possèdent leur propre connexion WiFi et l'équivalent de la box/gateway est en fait intégrée à l'équipement._<br>
 
 Les serveurs accesibles sont listés ci-dessous:
 
@@ -40,7 +40,7 @@ Pour accompagner la sortie de son dernier firmware, Somfy a éditer une liste tr
 
 [Equipements compatibles Somfy TaHoma](https://assets3.keepeek.com/medias/domain7918/_permalinks/SEO/media75513/somfy-solution-connectee-box-liste-compatibilites-tahoma.pdf)
 
-Après avoir été appairés via l’App TaHoma Somfy, ces matériels deviennent donc potentiellement pilotables via le plugin SomfyUnified.
+Après avoir été appairés via l’App TaHoma Somfy, ces matériels deviennent donc potentiellement pilotables da,s l'environnement Jeedom via le plugin SomfyUnified.
 
 Pour les utilisateurs ou futurs utilisateurs du plugin , je vous invite à vérifier si vos matériels peuvent être ainsi pilotés par Jeedom.
 
@@ -147,7 +147,7 @@ Dans l'état actuel du plugin, les fonctionnalités suivantes sont prévues mais
 2. D'une façon générale avec le plugin SomfyUnified, pas de widgets spécifiques associés aux commandes. Dans certains cas, des widgets dédiés sont appliqués sinon les widgets du core Jeedom s'appliquent.
 
 
-## Evolution des politiques Somfy et partenaires tiers
+## Evolution des politiques Somfy et partenaires tiers - Avis de non-responsabilité
 L'entité Jeedom ainsi que le concepteur du plugin **SomfyUnified** et ses extensions ne pourront, en aucun cas et d'aucune manière, être tenus responsables d'une évolution des politiques Somfy et partenaires tiers qui conduirait à :
 - une évolution significative des APIs rendant le plugin inopérant, ou
 - à la suppression de l'accès, par Somfy et/ou partenaires tiers, aux APIs telles qu'elles étaient définies lors de la conception du plugin et de ses extensions.
@@ -302,7 +302,8 @@ A cette date, l'inclusion des équipements suivant a été effectuée:
 |                            | netatmo:ElectricEnergyConsumptionSensor                                 | Legrand Netatmo   | 0      | 9      |
 |                            | zigbee:LinkyRadioTransmitterSensorComponent                             | Somfy             | 6      | 46     |
 | ExteriorScreen             | io:VerticalExteriorAwningIOComponent                                    |                   |        |        |
-| ExteriorVenetianBlind      | io:ExteriorVenetianBlindIOComponent                                     |                   |        |        |
+| ExteriorVenetianBlind      | io:DynamicExteriorVenetianBlindIOComponent                              |                   | 38     | 32     |
+|                            | io:ExteriorVenetianBlindIOComponent                                     |                   |        |        |
 |                            | rts:ExteriorVenetianBlindRTSComponent                                   |                   | 13     | 7      |
 | GarageDoor                 | io:DiscreteGarageOpenerIOComponent                                      |                   | 24     | 20     |
 |                            | io:DiscreteGarageOpenerWithPartialPositionIOComponent                   | Somfy             | 29     | 20     |
@@ -397,7 +398,8 @@ A cette date, l'inclusion des équipements suivant a été effectuée:
 |                            | netatmo:RainComponent                                                   | Legrand Netatmo   | 0      | 8      |
 | RemoteController           | io:DynamicRemoteController                                              |                   | 0      | 8      |
 |                            | io:IzymoController                                                      |                   |        |        |
-|                            | io:KeygoController                                                      |                   |        |        |
+|                            | io:KeygoController                                                      | Somfy             | 0      | 9      |
+|                            | io:KeypadController                                                     | Somfy             | 0      | 7      |
 |                            | rtds:RTDSRemoteControllerComponent                                      |                   |        |        |
 |                            | zigbee:ZigbeeRemoteComponent                                            |                   | 2      | 23     |
 | RollerShutter              | io:DynamicRollerShutterIOComponent                                      | Somfy             | 36     | 31     |
@@ -411,7 +413,8 @@ A cette date, l'inclusion des équipements suivant a été effectuée:
 |                            | rts:RollerShutterRTSComponent                                           | Somfy             |        |        |
 |                            | zigbee:ProfaluxGenericComponent                                         | Profalux          | 14     | 17     |
 |                            | zigbee:RollerShutterGenericComponent                                    | Profalux          | 15     | 27     |
-| Screen                     | io:VerticalInteriorBlindVeluxIOComponent                                |                   |        |        |
+| Screen                     | io:VerticalInteriorBlindGenericIOComponent                              |                   | 32     | 25     |
+|                            | io:VerticalInteriorBlindVeluxIOComponent                                |                   |        |        |
 |                            | ogp:Blind                                                               | Somfy             | 8      | 25     |
 |                            | rts:BlindRTSComponent                                                   |                   |        |        |
 | Shutter          	         | ogp:Shutter                                                             |                   |        |        |
