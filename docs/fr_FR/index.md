@@ -241,18 +241,18 @@ Si votre équipement n'est pas encore intégré à la Base de Configuration (BdC
 
 ## FAQ
 
-1. **Mon équipement a été créé mais il n’y a aucune commande qui apparait ?** ou **Vous obtenez un message INFORMATION *** NEW unknown component detected. Model ID: xxxx ...*<br>
-L’équipement n’est pas (encore) intégré dans la base de donnée (BdD) du plugin (voir ci-dessus).<br>
+1. **Mon équipement a été créé mais il n’y a aucune commande qui apparait ?** ou **Vous obtenez un message INFORMATION *** NEW unknown component detected. Model ID: xxxx ...**<br>
+   L’équipement n’est pas (encore) intégré dans la base de donnée (BdD) du plugin (voir ci-dessus).<br>
 
 2. **Je souhaite piloter des équipements controlés par une box qui ne se trouvent pas sur le même réseau local (LAN) que celui qui gère mon Jeedom.**<br>
-C'est le cas d'équipements situés dans une résidence secondaire par exemple. Oui, cela est possible en gérant vos équipements via le serveur CLOUD associé. Dans ce cas, votre box n'apparaitra pas dans le panel "Local IoT Gateways".
+   C'est le cas d'équipements situés dans une résidence secondaire par exemple. Oui, cela est possible en gérant vos équipements via le serveur CLOUD associé. Dans ce cas, votre box n'apparaitra pas dans le panel "Local IoT Gateways".
 
 3. **Puis-je enregistrer et gérer plusieurs serveurs avec mon plugin SomfyUnified ?.**<br>
-Oui, le plugin **SomfyUnified** assure la gestion de tous les serveurs enregistrés par l'utilisateur et choisis dans la liste du menu "Manage Servers" et correctement configurés.<br>
-Une configuration classique pourrait être: Somfy TaHoma CLOUD + Somfy TaHoma LOCAL + Cozytouch CLOUD.
+   Oui, le plugin **SomfyUnified** assure la gestion de tous les serveurs enregistrés par l'utilisateur et choisis dans la liste du menu "Manage Servers" et correctement configurés.<br>
+   Une configuration classique pourrait être: Somfy TaHoma CLOUD + Somfy TaHoma LOCAL + Cozytouch CLOUD.
 
 4. **Sur mon Jeedom, puis-je gérer des équipements Somfy TaHoma qui ne sont pas reconnus par l'API Somfy Local ?.**<br>
-Comme le plugin **SomfyUnified** assure la gestion de tous les serveurs enregistrés, il est possible de gérer ses équipements Somfy TaHoma en local pour profiter de l'avantages mode Cloudless et d'avoir accès également via le serveur CLOUD aux autres équipements non reconnus par votre box TaHoma en local.<br>
+   Comme le plugin **SomfyUnified** assure la gestion de tous les serveurs enregistrés, il est possible de gérer ses équipements Somfy TaHoma en local pour profiter de l'avantages mode Cloudless et d'avoir accès également via le serveur CLOUD aux autres équipements non reconnus par votre box TaHoma en local.<br>
 
 
 ## Liste des équipements en Base de Configuration (BdC) du plugin (Cozytouch WiFi Direct)
