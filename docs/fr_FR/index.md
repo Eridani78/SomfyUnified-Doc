@@ -231,6 +231,7 @@ Si votre équipement n'est pas encore intégré à la Base de Configuration (BdC
    Transmettre  au développeur et en Messagerie Directe (MD) le fichier:<br>
    `html/plugins/SomfyUnified/userData/setupData/setupData_cozytouch_wifi.txt`<br>
 <br>
+
 > **⚠️ NOTICE IMPORTANTE**
 >
 > Les informations ou fichiers demandés pouvent parfois contenir des informations à caractère privé ou confidentiel.<br>
