@@ -5,7 +5,7 @@
 
 | Plugin             | Version applicable |
 | :----------------: | :----------------: |
-| _SomfyUnified_     | _4.0.0_            |
+| _SomfyUnified_     | _3.5.2_            |
 | _SomfyUnifiedExt1_ | _3.0.0_            |
 | _SomfyUnifiedExt2_ | _1.0.0_            |
 
@@ -15,9 +15,9 @@ _Updated 2026 1210_
 Le plugin **SomfyUnified** est destiné à permettre une interface entre Jeedom et les équipements de l'écosystème Somfy.<br>
 Il supporte actuellement deux types d'équipements:<br>
 1) Equipements connectés nécessairement via une box/gateway compatible (TaHoma, Cozytouch, ...) (utilisent les API OverKiz)<br>
-2) Equipements connectés via WiFi Direct [^1] (utilisent l'API dédiée)<br>
+2) Equipements connectés via WiFi Direct (*) (utilisent l'API dédiée)<br>
 
-[^1] _Ces équipement possèdent leur propre connexion WiFi et l'équivalent de la box/gateway est en fait intégrée à l'équipement._<br>
+(*) _Ces équipement possèdent leur propre connexion WiFi et l'équivalent de la box/gateway est en fait intégrée à l'équipement._<br>
 
 Les serveurs accesibles sont listés ci-dessous:
 
