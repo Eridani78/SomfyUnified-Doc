@@ -215,7 +215,7 @@ C'est pour cela que, dans le plugin SomfyUnified, la suppression d'un équipemen
 Devant gérer plusieurs centaines d’équipements de type très différents, et au lieu de créer des configurations génériques à usage forcément plus limité, le design du plugin prévoit un paramétrage spécifique et adapté à chaque équipement supporté.
 Tout cela est géré dans une Base de Configuration (BdC) qui doit être mise à jour si un nouvel équipement non encore intégré se présente.
 
-Si votre équipement n'est pas encore intégré à la Base de Configuration (BdC) du plugin:<br>
+Si votre équipement n'est pas encore intégré à la Base de Configuration (BdC) du plugin, 2 différents cas peuvent se présenter:<br>
 
 1. **Mon équipement a été créé mais il n’y a aucune commande qui apparait ?**<br>
    C'est le cas pour les équipements gérés par l'API Overkiz.<br>
@@ -231,10 +231,10 @@ Si votre équipement n'est pas encore intégré à la Base de Configuration (BdC
    Transmettre  au développeur et en Messagerie Directe (MD) le fichier:<br>
    `html/plugins/SomfyUnified/userData/setupData/setupData_cozytouch_wifi.txt`<br>
 
-### NOTICE IMPORTANTE
-
-Les informations ou fichiers demandés pouvent parfois contenir des informations à caractère privé ou confidentiel.
-Par mesures de sécurité, ils devront donc **systématiquement** être transmis en mode Messagerie Directe (MD) qui assure un niveau de confidentialité et permet d'éviter une diffusion générale dans les fils de discussion sur Community.
+> **⚠️ NOTICE IMPORTANTE**
+>
+> Les informations ou fichiers demandés pouvent parfois contenir des informations à caractère privé ou confidentiel.
+> Par mesures de sécurité, ils devront donc **systématiquement** être transmis en mode Messagerie Directe (MD) qui assure un niveau de confidentialité et permet d'éviter une diffusion générale dans les fils de discussion sur Community.
 
 
 
