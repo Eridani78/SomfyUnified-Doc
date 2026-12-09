@@ -9,7 +9,7 @@
 | _SomfyUnifiedExt1_ | _3.0.0_            |
 | _SomfyUnifiedExt2_ | _1.0.0_            |
 
-_Updated 2026 1210_
+_Updated 2026 1209_
 
 ## Presentation SomfyUnified
 Le plugin **SomfyUnified** est destiné à permettre une interface entre Jeedom et les équipements de l'écosystème Somfy.<br>
@@ -233,9 +233,9 @@ Si votre équipement n'est pas encore intégré à la Base de Configuration (BdC
 
 > **⚠️ NOTICE IMPORTANTE**
 >
-> Les informations ou fichiers demandés pouvent parfois contenir des informations à caractère privé ou confidentiel.
+> Les informations ou fichiers demandés pouvent parfois contenir des informations à caractère privé ou confidentiel.<br>
 > Par mesures de sécurité, ils devront donc **systématiquement** être transmis en mode Messagerie Directe (MD) qui assure un niveau de confidentialité et permet d'éviter une diffusion générale dans les fils de discussion sur Community.
-
+> Veillez à vérifier leur contenu avant toute transmission au développeur.
 
 
 ## FAQ
