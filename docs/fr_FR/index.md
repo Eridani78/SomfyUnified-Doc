@@ -226,10 +226,10 @@ Si votre équipement n'est pas encore intégré à la Base de Configuration (BdC
 
 
 2. **Vous obtenez un message INFORMATION *** NEW unknown component detected. Model ID: xxxx → This equipment needs to be included in the plugin DB, please see & follow instructions in plugin documentation.**<br>
-C'est le cas pour les équipements gérés en WiFi Direct.<br>
-<br>
-Transmettre  au développeur et en Messagerie Directe (MD) le fichier:<br>
-`html/plugins/SomfyUnified/userData/setupData/setupData_cozytouch_wifi.txt`<br>
+   C'est le cas pour les équipements gérés en WiFi Direct.<br>
+
+   Transmettre  au développeur et en Messagerie Directe (MD) le fichier:<br>
+   `html/plugins/SomfyUnified/userData/setupData/setupData_cozytouch_wifi.txt`<br>
 
 ### NOTICE IMPORTANTE
 
