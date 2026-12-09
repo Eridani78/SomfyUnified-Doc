@@ -15,9 +15,9 @@ _Updated 2026 1210_
 Le plugin **SomfyUnified** est destiné à permettre une interface entre Jeedom et les équipements de l'écosystème Somfy.<br>
 Il supporte actuellement deux types d'équipements:<br>
 1) Equipements connectés nécessairement via une box/gateway compatible (TaHoma, Cozytouch, ...) (utilisent les API OverKiz)<br>
-2) Equipements connectés via WiFi Direct (*) (utilisent l'API dédiée)<br>
+2) Equipements connectés via WiFi Direct (1) (utilisent l'API dédiée)<br>
 
-(*) _Ces équipement possèdent leur propre connexion WiFi et l'équivalent de la box/gateway est en fait intégrée à l'équipement._<br>
+(1) _Ces équipement possèdent leur propre connexion WiFi et l'équivalent de la box/gateway est en fait intégrée à l'équipement._<br>
 
 Les serveurs accesibles sont listés ci-dessous:
 
@@ -36,15 +36,15 @@ Les serveurs accesibles sont listés ci-dessous:
 >- **Ubiwizz**
 
 ### SOMFY: liste des matériels compatibles TaHoma
-Pour accompagner la sortie de son dernier firmware, Somfy a éditer une liste très complète des matériels compatibles TaHoma dont je vous joins ici le lien:
+Pour accompagner la sortie de son dernier firmware, Somfy a éditer une liste très complète des matériels compatibles TaHoma qui sont consultables via le lien suivant:
 
-[Equipements compatibles Somfy TaHoma](https://assets3.keepeek.com/medias/domain7918/_permalinks/SEO/media75513/somfy-solution-connectee-box-liste-compatibilites-tahoma.pdf)
+[Liste des équipements compatibles Somfy TaHoma](https://assets3.keepeek.com/medias/domain7918/_permalinks/SEO/media75513/somfy-solution-connectee-box-liste-compatibilites-tahoma.pdf)
 
-Après avoir été appairés via l’App TaHoma Somfy, ces matériels deviennent donc potentiellement pilotables da,s l'environnement Jeedom via le plugin SomfyUnified.
+Après avoir été appairés via l’App TaHoma Somfy, ces matériels deviennent donc potentiellement pilotables dans l'environnement Jeedom via le plugin SomfyUnified.
 
 Pour les utilisateurs ou futurs utilisateurs du plugin , je vous invite à vérifier si vos matériels peuvent être ainsi pilotés par Jeedom.
 
-Voir liste détaillée des équipements déja inclus dans la base de configuration en fin de documentation.
+Voir aussi la liste détaillée des équipements déja inclus dans la Base de Configuration (BdC) en fin de cette documentation.
 
 ## Presentation SomfyUnifiedExt1 - SomfyUnifiedExt2
 Les plugins **SomfyUnifiedExt1** et **SomfyUnifiedExt2**:<br>
@@ -110,8 +110,8 @@ La liste des équipements dont le fichier de configuration est intégré au plug
 ### Compatibilité Debian
 
 Le plugin **SomfyUnified** est compatible des systèmes fonctionnant sous:<br>
-- Debian 11<br>
 - Debian 12<br>
+- Debian 13<br>
 
 
 ## Statut de validation du plugin
@@ -225,7 +225,7 @@ Une configuration classique pourrait être: Somfy TaHoma CLOUD + Somfy TaHoma LO
 Comme le plugin **SomfyUnified** assure la gestion de tous les serveurs enregistrés, il est possible de gérer ses équipements Somfy TaHoma en local pour profiter de l'avantages mode Cloudless et d'avoir accès également via le serveur CLOUD aux autres équipements non reconnus par votre box TaHoma en local.<br>
 
 
-## Liste des équipements en BdD du plugin (Cozytouch WiFi Direct)
+## Liste des équipements en Base de Configuration (BdC) du plugin (Cozytouch WiFi Direct)
 
 A cette date, l'inclusion des équipements suivant (2) a été effectuée:
 
@@ -252,201 +252,201 @@ A cette date, l'inclusion des équipements suivant (2) a été effectuée:
 (2) Dans chaque famille, certains modeles uniquement car leur identifiant depand du modele, de la puissance, de la forme, de la couleur, etc ...<br>
 (3) _via Atlantic Cozytouch Hub (Zigbee protocol connected devices)_<br>
 
-## Liste des équipements en BdC du plugin (API Overkiz)
+## Liste des équipements en Base de Configuration (BdC) du plugin (API Overkiz)
 
 A cette date, l'inclusion des équipements suivant a été effectuée:
 
-| Type Equipement            |  Identifiant Equipement                                                 | Constructeur      | Action | Info   |
-| :------------------------- | :---------------------------------------------------------------------- | :---------------- | :----- | :----- |
-| AirSensor                  | io:CO2IOSystemDeviceSensor                                              | Atlantic          | 0      | 11     |
-| Alarm                      | internal:TSKAlarmComponent                                              | Somfy             | 14     | 9      |
-|                            | io:AlarmIOComponent                                                     |                   |        |        |
-|                            | myfox:SomfyProtectAlarmController                                       | Somfy             | 6      | 12     |
-| Awning                     | io:AwningValanceIOComponent                                             |                   |        |        |
-|                            | io:HorizontalAwningIOComponent                                          |                   |        |        |
-|                            | ogp:Awning                                                              |                   |        |        |
-|                            | rts:HorizontalAwningRTSComponent                                        |                   |        |        |
-| CarbonDioxideSensor        | netatmo:CO2Component                                                    | Legrand Netatmo   |        |        |
-| CircuitBreaker             | netatmo:ElectricVehicleChargerComponent                                 | Legrand Netatmo   | 6      | 18     |
-| ConfigurationComponent     | netatmo:ConfigurationComponent                                          | Legrand Netatmo   |        |        |
-|                            | netatmo:HomeController                                                  | Legrand Netatmo   |        |        |
-|                            | netatmo:WeatherStationConfigurationComponent                            | Legrand Netatmo   |        |        |
-|                            | zigbee:SomfyConfigurationToolComponent                                  | Somfy             | 15     | 28     |
-| ConsumptionSensor          | io:DHWRelatedFossilEnergyConsumptionSensor                              |                   |        |        |
-|                            | io:HeatingRelatedFossilEnergyConsumptionSensor                          |                   |        |        |
-|                            | io:TotalFossilEnergyConsumptionSensor                                   |                   |        |        |
-| ContactSensor              | io:ContactIOSystemDeviceSensor                                          |                   |        |        |
-|                            | io:SomfyContactIOSystemSensor                                           |                   |        |        |
-|                            | rtds:RTDSContactSensor                                                  |                   |        |        |
-|                            | zigbee:DoorSensorComponent                                              |                   |        |        |
-| Dock                       | internal:TSKDockComponent                                               |                   |        |        |
-| DoorLock                   | myfox:SomfyProtectDoorLock                                              | Somfy             | 3      | 10     |
-| ElectricitySensor          | io:AirConditioningElectricalEnergyConsumptionSensor                     |                   |        |        |
-|                            | io:CoolingRelatedElectricalEnergyConsumptionSensor                      | Atlantic          | 0      | 22     |
-|                            | io:CumulatedElectricalEnergyConsumptionIOSystemDeviceSensor             |                   |        |        |
-|                            | io:DHWCumulatedElectricalEnergyConsumptionIOSystemDeviceSensor          |                   |        |        |
-|                            | io:DHWElectricalEnergyConsumptionSensor                                 |                   |        |        |
-|                            | io:DHWRelatedElectricalEnergyConsumptionSensor                          |                   |        |        |
-|                            | io:ElectricityMeterComponent                                            |                   |        |        |
-|                            | io:EnergyConsumptionSensorsConfigurationComponent                       |                   |        |        |
-|                            | io:EnergyConsumptionSensorsHeatPumpComponent                            |                   |        |        |
-|                            | io:HeatingElectricalEnergyConsumptionSensor                             |                   |        |        |
-|                            | io:HeatingRelatedElectricalEnergyConsumptionSensor                      |                   |        |        |
-|                            | io:OtherElectricalEnergyConsumptionSensor                               |                   |        |        |
-|                            | io:PlugsElectricalEnergyConsumptionSensor                               |                   |        |        |
-|                            | io:TotalElectricalEnergyConsumptionIOSystemSensor                       |                   |        |        |
-|                            | io:TotalElectricalEnergyConsumptionSensor                               |                   |        |        |
-|                            | modbuslink:DHWCumulatedElectricalEnergyConsumptionMBLSystemDeviceSensor | Atlantic, Thermor | 1      | 18     |
-|                            | modbus:YutakiV2DHWElectricalEnergyConsumptionComponent                  | Hitachi           |        | 8      |
-|                            | modbus:YutakiV2SpaceHeatingElectricalEnergyConsumptionComponent         | Hitachi           |        | 8      |
-|                            | netatmo:ElectricEnergyConsumptionSensor                                 | Legrand Netatmo   | 0      | 9      |
-|                            | zigbee:LinkyRadioTransmitterSensorComponent                             | Somfy             | 6      | 46     |
-| ExteriorScreen             | io:VerticalExteriorAwningIOComponent                                    |                   |        |        |
-| ExteriorVenetianBlind      | io:DynamicExteriorVenetianBlindIOComponent                              |                   | 38     | 32     |
-|                            | io:ExteriorVenetianBlindIOComponent                                     |                   |        |        |
-|                            | rts:ExteriorVenetianBlindRTSComponent                                   |                   | 13     | 7      |
-| GarageDoor                 | io:DiscreteGarageOpenerIOComponent                                      |                   | 24     | 20     |
-|                            | io:DiscreteGarageOpenerWithPartialPositionIOComponent                   | Somfy             | 29     | 20     |
-|                            | io:DynamicGarageDoor                                                    | Somfy             | 27     | 28     |
-|                            | io:GarageOpenerIOComponent                                              |                   | 25     | 21     |
-|                            | ogp:GarageDoor                                                          |                   |        |        |
-|                            | rts:GarageDoorWithVentilationPositionRTSComponent                       |                   | 10     |        |
-|                            | rts:GarageDoorRTSComponent                                              | Somfy             | 9      | 7      |
-|                            | rts:GarageDoor4TRTSComponent                                            |                   | 3      | 6      |
-|                            | rts:SlidingGarageDoorWithPedestrianPositionRTSComponent                 |                   | 10     | 7      |
-| Gate                       | io:DynamicGateIOComponent                                               | Somfy             | 26     | 26     |
-|                            | io:SlidingDiscreteFullyPedestriableGateOpenerIOComponent                |                   |        |        |
-|                            | io:SlidingDiscreteGateOpenerIOComponent                                 |                   |        |        |
-|                            | ogp:Gate                                                                |                   | 4      | 14     |
-|                            | rts:GateOpenerRTSComponent                                              |                   | 9      |        |
-|                            | rts:GateOpenerRTS4TComponent                                            |                   | 3      | 6      |
-|                            | rts:SlidingGateOpenerRTSComponent                                       |                   |        |        |
-| Generic                    | ovp:ModbusMainController                                                | Hitachi           | 3      | 8      |
-| HeatingSystem              | io:AtlanticElectricalHeaterIOComponent                                  | Atlantic          |        |        |
-|                            | io:AtlanticElectricalHeaterWithAdjustableTemperatureSetpointIOComponent | Atlantic          |        |        |
-|                            | io:AtlanticElectricalTowelDryerIOComponent                              | Atlantic          |        |        |
-|                            | io:AtlanticElectricalTowelDryer_IC3_IOComponent                         | Atlantic          |        |        |
-|                            | io:AtlanticPassAPCBoilerMainComponent                                   | Atlantic          |        |        |
-|                            | io:AtlanticPassAPCHeatingAndCoolingZoneComponent                        | Atlantic          | 28     | 28     |
-|                            | io:AtlanticPassAPCHeatingZoneComponent                                  | Atlantic          |        |        |
-|                            | io:AtlanticPassAPCHeatPumpMainComponent                                 | Atlantic          |        |        |
-|                            | io:AtlanticPassAPCZoneControlMainComponent                              | Atlantic          |        |        |
-|                            | io:AtlanticPassAPCZoneControlZoneComponent                              | Atlantic          | 32     | 30     |
-|                            | io:HeatingValveIOComponent                                              | Somfy             | 16     | 42     |
-|                            | modbus:YutakiRoomThermostatZone1Component                               | Hitachi           |        | 7      |
-|                            | modbus:YutakiRoomThermostatZone2Component                               | Hitachi           |        | 7      |
-|                            | netatmo:NetatmoRoomController                                           | Legrand Netatmo   | 6      | 20     |
-|                            | netatmo:ThermostatHeatingCoolingComponent                               | Legrand Netatmo   | 1      | 16     |
-|                            | ogp:HvacZone                                                            | Daikin            | 9      | 47     |
-| HitachiHeatingSystem       | hlrrwifi:HLinkMainController                                            | Hitachi           | 1      | 20     |
-|                            | modbus:YutakiMainComponent                                              | Hitachi           | 41     | 73     |
-|                            | modbus:YutakiV2DHWTComponent                                            | Hitachi           | 18     | 21     |
-|                            | modbus:YutakiV2Zone1Component                                           | Hitachi           | 26     | 25     |
-|                            | modbus:YutakiV2Zone2Component                                           | Hitachi           | 26     | 25     |
-| HumiditySensor             | io:RelativeHumidityIOSystemDeviceSensor                                 |                   |        |        |
-|                            | netatmo:HumidityComponent                                               | Legrand Netatmo   |        |        |
-|                            | netatmo:NetatmoHumidityMeasurement                                      | Legrand Netatmo   |        | 8      |
-|                            | zigbee:RelativeHumidityComponent                                        |                   |        |        |
-| Light                      | hue:ColorTemperatureLightBulbHUEComponent                               | Philps Hue        |        |        |
-|                            | hue:ExtendedColorLightCandleHUEComponent                                | Philps Hue        |        |        |
-|                            | hue:GenericColorTemperatureLightHUEComponent                            | Philps Hue        |        |        |
-|                            | hue:GenericDimmableLightHUEComponent                                    | Philps Hue        |        |        |
-|                            | hue:GenericExtendedColorLightHUEComponent                               | Philps Hue        |        |        |
-|                            | io:AtlanticDimmableLightIOComponent                                     | Atlantic          | 19     | 8      |
-|                            | io:DimmableLightIOComponent                                             |                   |        |        |
-|                            | io:DimmableLightIOComponent                                             |                   |        |        |
-|                            | io:DimmableLightMicroModuleSomfyIOComponent                             | Somfy             | 35     | 22     |
-|                            | io:DimmableRGBLightIOComponent                                          |                   |        |        |
-|                            | io:DynamicLight                                                         | Somfy             | 27     | 23     |
-|                            | io:LightMicroModuleSomfyIOComponent                                     |                   |        |        |
-|                            | ogp:Light                                                               |                   |        |        |
-|                            | rts:LightRTSComponent                                                   |                   |        |        |
-|                            | zigbee:ColorLightComponent                                              |                   | 26     | 33     |
-|                            | zigbee:ColorTemperatureCIEXYLightComponent                              |                   | 21     | 28     |
-|                            | zigbee:ColorTemperatureLightComponent                                   |                   | 19     | 26     |
-|                            | zigbee:OnOffLightComponent                                              |                   | 14     | 22     |
-| LightSensor                | io:LightIOSystemDeviceSensor                                            |                   |        |        |
-|                            | io:LightIOSystemSensor                                                  |                   |        |        |
-|                            | io:LightSensor                                                          | Somfy             | 5      | 21     |
-|                            | io:SunEnergyActuatorSensor                                              | Somfy             |        | 9      |
-| MusicPlayer                | ogp:AudioPlayer                                                         |                   |        |        |
-| NetworkComponent           | zigbee:ZigbeeNetworkNode                                                |                   | 4      | 11     |
-| NoiseSensor                | netatmo:NoiseComponent                                                  | Legrand Netatmo   |        |        |
-| OccupancySensor            | io:OccupancyIOSystemDeviceSensor                                        |                   |        |        |
-|                            | zigbee:MotionSensorComponent                                            |                   | 6      | 25     |
-| OnOff                      | io:DynamicOutletIOComponent                                             | Somfy             | 25     | 21     |
-|                            | io:OnOffIOComponent                                                     |                   |        |        |
-|                            | zigbee:OnOffComponent                                                   |                   | 14     | 24     |
-| Pergola      	             | io:SimpleBioclimaticPergolaIOComponent                                  |                   |        |        |
-|                            | ogp:Pergola                                                             |                   |        |        |
-|                            | rts:BioclimaticPergolaRTSComponent                                      |                   |        |        |
-| Pod                        | internal:PodMiniComponent                                               |                   |        |        |
-|                            | internal:PodV2Component                                                 |                   |        |        |
-|                            | internal:PodV3Component                                                 |                   |        |        |
-|                            | internal:UPodComponent                                                  |                   |        |        |
-|                            | internal:UPodNetWorkComponent                                           |                   |        |        |
-| ProtocolGateway            | enocean:TransceiverEnoceanComponent                                     |                   |        |        |
-|                            | hlrrwifi:HLRRWifiBridge                                                 | Hitachi           | 2      | 8      |
-|                            | homekit:StackComponent                                                  |                   |        |        |
-|                            | hue:BridgeHUEV2Component                                                | Philps Hue        |        |        |
-|                            | io:StackComponent                                                       |                   |        |        |
-|                            | ogp:Bridge                                                              |                   |        |        |
-|                            | ogp:Gateway                                                             |                   |        |        |
-|                            | zigbee:StackV3Component                                                 |                   |        |        |
-|                            | zigbee:TransceiverV3_0Component                                         |                   |        |        |
-| RainSensor                 | io:SomfyRainIOSystemSensor                                              | Somfy             | 1      | 14     |
-|                            | netatmo:RainComponent                                                   | Legrand Netatmo   | 0      | 8      |
-| RemoteController           | io:DynamicRemoteController                                              |                   | 0      | 8      |
-|                            | io:IzymoController                                                      |                   |        |        |
-|                            | io:KeygoController                                                      | Somfy             | 0      | 9      |
-|                            | io:KeypadController                                                     | Somfy             | 0      | 7      |
-|                            | rtds:RTDSRemoteControllerComponent                                      |                   |        |        |
-|                            | zigbee:ZigbeeRemoteComponent                                            |                   | 2      | 23     |
-| RollerShutter              | io:DynamicRollerShutterIOComponent                                      | Somfy             | 36     | 31     |
-|                            | io:MicroModuleRollerShutterSomfyIOComponent                             | Somfy             | 34     | 24     |
-|                            | io:RollerShutterGenericIOComponent                                      |                   |        |        |
-|                            | io:RollerShutterUnoIOComponent                                          | Somfy             | 34     | 28     |
-|                            | io:RollerShutterVeluxIOComponent                                        |                   |        |        |
-|                            | io:RollerShutterWithBatterySomfyIOComponent                             |                   |        |        |
-|                            | io:RollerShutterWithLowSpeedManagementIOComponent                       | Somfy             |        |        |
-|                            | profalux868:Profalux868RollerShutter                                    | Profalux          | 7      | 6      |
-|                            | rts:RollerShutterRTSComponent                                           | Somfy             |        |        |
-|                            | zigbee:ProfaluxGenericComponent                                         | Profalux          | 14     | 17     |
-|                            | zigbee:RollerShutterGenericComponent                                    | Profalux          | 15     | 27     |
-| Screen                     | io:VerticalInteriorBlindGenericIOComponent                              |                   | 32     | 25     |
-|                            | io:VerticalInteriorBlindVeluxIOComponent                                |                   |        |        |
-|                            | ogp:Blind                                                               | Somfy             | 8      | 25     |
-|                            | rts:BlindRTSComponent                                                   |                   |        |        |
-| Shutter          	         | ogp:Shutter                                                             |                   |        |        |
-| SmokeSensor                | io:SomfySmokeIOSystemSensor                                             | Somfy             |        |        |
-| SwingingShutter            | rts:SwingingShutterRTSComponent                                         |                   |        |        |
-|                            | io:SwingingShutterSomfyIOComponent                                      | Somfy             | 29     | 21     |
-| TemperatureSensor          | io:AtlanticPassAPCOutsideTemperatureSensor                              | Atlantic          |        |        |
-|                            | io:AtlanticPassAPCZoneTemperatureSensor                                 | Atlantic          |        |        |
-|                            | io:TemperatureInCelciusIOSystemDeviceSensor                             |                   |        |        |
-|                            | io:TemperatureIOSystemSensor                                            | Somfy             | 1      | 19     |
-|                            | io:TemperatureMeasurementSensor                                         |                   | 0      | 8      |
-|                            | io:TemperatureSensor                                                    | Somfy             | 5      | 21     |
-|                            | netatmo:NetatmoThermostatTemperatureSensor                              | Legrand Netatmo   | 0      | 8      |
-|                            | netatmo:TemperatureComponent                                            | Legrand Netatmo   |        |        |
-|                            | ogp:TemperatureSensor                                                   | Daikin            |        |        |
-|                            | zigbee:TemperatureSensorComponent                                       |                   |        |        |
-| VenetianBlind              | ogp:VenetianBlind                                                       | Somfy             | 11     | 16     |
-| VentilationSystem          | io:AtlanticHeatRecoveryVentilationIOComponent                           | Atlantic          | 25     | 30     |
-| WaterHeatingSystem         | io:AtlanticDomesticHotWaterProductionIOComponent                        | Atlantic          | 25     | 27     |
-|                            | io:AtlanticDomesticHotWaterProductionV2_AEX_IOComponent                 | Atlantic          | 54     | 55     |
-|                            | io:AtlanticDomesticHotWaterProductionV2_CETHI_V4_IOComponent            | Atlantic          | 54     | 56     |
-|                            | io:AtlanticDomesticHotWaterProductionV2_CE_FLAT_C2_IOComponent          | Atlantic          | 75     | 75     |
-|                            | io:AtlanticDomesticHotWaterProductionV2_CE_S4_IOComponent               | Atlantic          | 75     | 75     |
-|                            | io:AtlanticDomesticHotWaterProductionV2_CV4E_IOComponent                | Atlantic          | 54     | 56     |
-|                            | io:AtlanticDomesticHotWaterProductionV2_SPLIT_IOComponent               | Atlantic          | 54     | 55     |
-|                            | io:AtlanticPassAPCDHWComponent                                          | Atlantic          | 17     | 17     |
-|                            | io:DomesticHotWaterTankComponent                                        |                   | 2      | 9      |
-|                            | modbuslink:AtlanticDomesticHotWaterProductionMBLComponent               | Atlantic, Thermor | 51     | 49     |
-|                            | ogp:DomesticHotWater                                                    | Daikin            | 6      | 45     |
-| WaterSensor                | zigbee:WaterLeakageSensorComponent                                      |                   | 6      | 24     |
-| WeatherSensor              | core:WeatherSystemSensor                                                |                   |        |        |
-| Wifi                       | internal:WifiComponent                                                  |                   |        |        |
-| Window                     | io:WindowOpenerVeluxIOComponent                                         | Velux             |        |        |
-|                            | ogp:Window                                                              | Velux             | 9      | 27     |
-| WindSensor                 | netatmo:WindComponent                                                   | Legrand Netatmo   | 0      | 9      |
+| Type Equipement        |  Identifiant Equipement                                                 | Constructeur      | Action | Info   |
+| :--------------------- | :---------------------------------------------------------------------- | :---------------- | :----- | :----- |
+| AirSensor              | io:CO2IOSystemDeviceSensor                                              | Atlantic          | 0      | 11     |
+| Alarm                  | internal:TSKAlarmComponent                                              | Somfy             | 14     | 9      |
+|                        | io:AlarmIOComponent                                                     |                   |        |        |
+|                        | myfox:SomfyProtectAlarmController                                       | Somfy             | 6      | 12     |
+| Awning                 | io:AwningValanceIOComponent                                             |                   |        |        |
+|                        | io:HorizontalAwningIOComponent                                          |                   |        |        |
+|                        | ogp:Awning                                                              |                   |        |        |
+|                        | rts:HorizontalAwningRTSComponent                                        |                   |        |        |
+| CarbonDioxideSensor    | netatmo:CO2Component                                                    | Legrand Netatmo   |        |        |
+| CircuitBreaker         | netatmo:ElectricVehicleChargerComponent                                 | Legrand Netatmo   | 6      | 18     |
+| ConfigurationComponent | netatmo:ConfigurationComponent                                          | Legrand Netatmo   |        |        |
+|                        | netatmo:HomeController                                                  | Legrand Netatmo   |        |        |
+|                        | netatmo:WeatherStationConfigurationComponent                            | Legrand Netatmo   |        |        |
+|                        | zigbee:SomfyConfigurationToolComponent                                  | Somfy             | 15     | 28     |
+| ConsumptionSensor      | io:DHWRelatedFossilEnergyConsumptionSensor                              |                   |        |        |
+|                        | io:HeatingRelatedFossilEnergyConsumptionSensor                          |                   |        |        |
+|                        | io:TotalFossilEnergyConsumptionSensor                                   |                   |        |        |
+| ContactSensor          | io:ContactIOSystemDeviceSensor                                          |                   |        |        |
+|                        | io:SomfyContactIOSystemSensor                                           |                   |        |        |
+|                        | rtds:RTDSContactSensor                                                  |                   |        |        |
+|                        | zigbee:DoorSensorComponent                                              |                   |        |        |
+| Dock                   | internal:TSKDockComponent                                               |                   |        |        |
+| DoorLock               | myfox:SomfyProtectDoorLock                                              | Somfy             | 3      | 10     |
+| ElectricitySensor      | io:AirConditioningElectricalEnergyConsumptionSensor                     |                   |        |        |
+|                        | io:CoolingRelatedElectricalEnergyConsumptionSensor                      | Atlantic          | 0      | 22     |
+|                        | io:CumulatedElectricalEnergyConsumptionIOSystemDeviceSensor             |                   |        |        |
+|                        | io:DHWCumulatedElectricalEnergyConsumptionIOSystemDeviceSensor          |                   |        |        |
+|                        | io:DHWElectricalEnergyConsumptionSensor                                 |                   |        |        |
+|                        | io:DHWRelatedElectricalEnergyConsumptionSensor                          |                   |        |        |
+|                        | io:ElectricityMeterComponent                                            |                   |        |        |
+|                        | io:EnergyConsumptionSensorsConfigurationComponent                       |                   |        |        |
+|                        | io:EnergyConsumptionSensorsHeatPumpComponent                            |                   |        |        |
+|                        | io:HeatingElectricalEnergyConsumptionSensor                             |                   |        |        |
+|                        | io:HeatingRelatedElectricalEnergyConsumptionSensor                      |                   |        |        |
+|                        | io:OtherElectricalEnergyConsumptionSensor                               |                   |        |        |
+|                        | io:PlugsElectricalEnergyConsumptionSensor                               |                   |        |        |
+|                        | io:TotalElectricalEnergyConsumptionIOSystemSensor                       |                   |        |        |
+|                        | io:TotalElectricalEnergyConsumptionSensor                               |                   |        |        |
+|                        | modbuslink:DHWCumulatedElectricalEnergyConsumptionMBLSystemDeviceSensor | Atlantic, Thermor | 1      | 18     |
+|                        | modbus:YutakiV2DHWElectricalEnergyConsumptionComponent                  | Hitachi           |        | 8      |
+|                        | modbus:YutakiV2SpaceHeatingElectricalEnergyConsumptionComponent         | Hitachi           |        | 8      |
+|                        | netatmo:ElectricEnergyConsumptionSensor                                 | Legrand Netatmo   | 0      | 9      |
+|                        | zigbee:LinkyRadioTransmitterSensorComponent                             | Somfy             | 6      | 46     |
+| ExteriorScreen         | io:VerticalExteriorAwningIOComponent                                    |                   |        |        |
+| ExteriorVenetianBlind  | io:DynamicExteriorVenetianBlindIOComponent                              |                   | 38     | 32     |
+|                        | io:ExteriorVenetianBlindIOComponent                                     |                   |        |        |
+|                        | rts:ExteriorVenetianBlindRTSComponent                                   |                   | 13     | 7      |
+| GarageDoor             | io:DiscreteGarageOpenerIOComponent                                      |                   | 24     | 20     |
+|                        | io:DiscreteGarageOpenerWithPartialPositionIOComponent                   | Somfy             | 29     | 20     |
+|                        | io:DynamicGarageDoor                                                    | Somfy             | 27     | 28     |
+|                        | io:GarageOpenerIOComponent                                              |                   | 25     | 21     |
+|                        | ogp:GarageDoor                                                          |                   |        |        |
+|                        | rts:GarageDoorWithVentilationPositionRTSComponent                       |                   | 10     |        |
+|                        | rts:GarageDoorRTSComponent                                              | Somfy             | 9      | 7      |
+|                        | rts:GarageDoor4TRTSComponent                                            |                   | 3      | 6      |
+|                        | rts:SlidingGarageDoorWithPedestrianPositionRTSComponent                 |                   | 10     | 7      |
+| Gate                   | io:DynamicGateIOComponent                                               | Somfy             | 26     | 26     |
+|                        | io:SlidingDiscreteFullyPedestriableGateOpenerIOComponent                |                   |        |        |
+|                        | io:SlidingDiscreteGateOpenerIOComponent                                 |                   |        |        |
+|                        | ogp:Gate                                                                |                   | 4      | 14     |
+|                        | rts:GateOpenerRTSComponent                                              |                   | 9      |        |
+|                        | rts:GateOpenerRTS4TComponent                                            |                   | 3      | 6      |
+|                        | rts:SlidingGateOpenerRTSComponent                                       |                   |        |        |
+| Generic                | ovp:ModbusMainController                                                | Hitachi           | 3      | 8      |
+| HeatingSystem          | io:AtlanticElectricalHeaterIOComponent                                  | Atlantic          |        |        |
+|                        | io:AtlanticElectricalHeaterWithAdjustableTemperatureSetpointIOComponent | Atlantic          |        |        |
+|                        | io:AtlanticElectricalTowelDryerIOComponent                              | Atlantic          |        |        |
+|                        | io:AtlanticElectricalTowelDryer_IC3_IOComponent                         | Atlantic          |        |        |
+|                        | io:AtlanticPassAPCBoilerMainComponent                                   | Atlantic          |        |        |
+|                        | io:AtlanticPassAPCHeatingAndCoolingZoneComponent                        | Atlantic          | 28     | 28     |
+|                        | io:AtlanticPassAPCHeatingZoneComponent                                  | Atlantic          |        |        |
+|                        | io:AtlanticPassAPCHeatPumpMainComponent                                 | Atlantic          |        |        |
+|                        | io:AtlanticPassAPCZoneControlMainComponent                              | Atlantic          |        |        |
+|                        | io:AtlanticPassAPCZoneControlZoneComponent                              | Atlantic          | 32     | 30     |
+|                        | io:HeatingValveIOComponent                                              | Somfy             | 16     | 42     |
+|                        | modbus:YutakiRoomThermostatZone1Component                               | Hitachi           |        | 7      |
+|                        | modbus:YutakiRoomThermostatZone2Component                               | Hitachi           |        | 7      |
+|                        | netatmo:NetatmoRoomController                                           | Legrand Netatmo   | 6      | 20     |
+|                        | netatmo:ThermostatHeatingCoolingComponent                               | Legrand Netatmo   | 1      | 16     |
+|                        | ogp:HvacZone                                                            | Daikin            | 9      | 47     |
+| HitachiHeatingSystem   | hlrrwifi:HLinkMainController                                            | Hitachi           | 1      | 20     |
+|                        | modbus:YutakiMainComponent                                              | Hitachi           | 41     | 73     |
+|                        | modbus:YutakiV2DHWTComponent                                            | Hitachi           | 18     | 21     |
+|                        | modbus:YutakiV2Zone1Component                                           | Hitachi           | 26     | 25     |
+|                        | modbus:YutakiV2Zone2Component                                           | Hitachi           | 26     | 25     |
+| HumiditySensor         | io:RelativeHumidityIOSystemDeviceSensor                                 |                   |        |        |
+|                        | netatmo:HumidityComponent                                               | Legrand Netatmo   |        |        |
+|                        | netatmo:NetatmoHumidityMeasurement                                      | Legrand Netatmo   |        | 8      |
+|                        | zigbee:RelativeHumidityComponent                                        |                   |        |        |
+| Light                  | hue:ColorTemperatureLightBulbHUEComponent                               | Philps Hue        |        |        |
+|                        | hue:ExtendedColorLightCandleHUEComponent                                | Philps Hue        |        |        |
+|                        | hue:GenericColorTemperatureLightHUEComponent                            | Philps Hue        |        |        |
+|                        | hue:GenericDimmableLightHUEComponent                                    | Philps Hue        |        |        |
+|                        | hue:GenericExtendedColorLightHUEComponent                               | Philps Hue        |        |        |
+|                        | io:AtlanticDimmableLightIOComponent                                     | Atlantic          | 19     | 8      |
+|                        | io:DimmableLightIOComponent                                             |                   |        |        |
+|                        | io:DimmableLightIOComponent                                             |                   |        |        |
+|                        | io:DimmableLightMicroModuleSomfyIOComponent                             | Somfy             | 35     | 22     |
+|                        | io:DimmableRGBLightIOComponent                                          |                   |        |        |
+|                        | io:DynamicLight                                                         | Somfy             | 27     | 23     |
+|                        | io:LightMicroModuleSomfyIOComponent                                     |                   |        |        |
+|                        | ogp:Light                                                               |                   |        |        |
+|                        | rts:LightRTSComponent                                                   |                   |        |        |
+|                        | zigbee:ColorLightComponent                                              |                   | 26     | 33     |
+|                        | zigbee:ColorTemperatureCIEXYLightComponent                              |                   | 21     | 28     |
+|                        | zigbee:ColorTemperatureLightComponent                                   |                   | 19     | 26     |
+|                        | zigbee:OnOffLightComponent                                              |                   | 14     | 22     |
+| LightSensor            | io:LightIOSystemDeviceSensor                                            |                   |        |        |
+|                        | io:LightIOSystemSensor                                                  |                   |        |        |
+|                        | io:LightSensor                                                          | Somfy             | 5      | 21     |
+|                        | io:SunEnergyActuatorSensor                                              | Somfy             |        | 9      |
+| MusicPlayer            | ogp:AudioPlayer                                                         |                   |        |        |
+| NetworkComponent       | zigbee:ZigbeeNetworkNode                                                |                   | 4      | 11     |
+| NoiseSensor            | netatmo:NoiseComponent                                                  | Legrand Netatmo   |        |        |
+| OccupancySensor        | io:OccupancyIOSystemDeviceSensor                                        |                   |        |        |
+|                        | zigbee:MotionSensorComponent                                            |                   | 6      | 25     |
+| OnOff                  | io:DynamicOutletIOComponent                                             | Somfy             | 25     | 21     |
+|                        | io:OnOffIOComponent                                                     |                   |        |        |
+|                        | zigbee:OnOffComponent                                                   |                   | 14     | 24     |
+| Pergola      	         | io:SimpleBioclimaticPergolaIOComponent                                  |                   |        |        |
+|                        | ogp:Pergola                                                             |                   |        |        |
+|                        | rts:BioclimaticPergolaRTSComponent                                      |                   |        |        |
+| Pod                    | internal:PodMiniComponent                                               |                   |        |        |
+|                        | internal:PodV2Component                                                 |                   |        |        |
+|                        | internal:PodV3Component                                                 |                   |        |        |
+|                        | internal:UPodComponent                                                  |                   |        |        |
+|                        | internal:UPodNetWorkComponent                                           |                   |        |        |
+| ProtocolGateway        | enocean:TransceiverEnoceanComponent                                     |                   |        |        |
+|                        | hlrrwifi:HLRRWifiBridge                                                 | Hitachi           | 2      | 8      |
+|                        | homekit:StackComponent                                                  |                   |        |        |
+|                        | hue:BridgeHUEV2Component                                                | Philps Hue        |        |        |
+|                        | io:StackComponent                                                       |                   |        |        |
+|                        | ogp:Bridge                                                              |                   |        |        |
+|                        | ogp:Gateway                                                             |                   |        |        |
+|                        | zigbee:StackV3Component                                                 |                   |        |        |
+|                        | zigbee:TransceiverV3_0Component                                         |                   |        |        |
+| RainSensor             | io:SomfyRainIOSystemSensor                                              | Somfy             | 1      | 14     |
+|                        | netatmo:RainComponent                                                   | Legrand Netatmo   | 0      | 8      |
+| RemoteController       | io:DynamicRemoteController                                              |                   | 0      | 8      |
+|                        | io:IzymoController                                                      |                   |        |        |
+|                        | io:KeygoController                                                      | Somfy             | 0      | 9      |
+|                        | io:KeypadController                                                     | Somfy             | 0      | 7      |
+|                        | rtds:RTDSRemoteControllerComponent                                      |                   |        |        |
+|                        | zigbee:ZigbeeRemoteComponent                                            |                   | 2      | 23     |
+| RollerShutter          | io:DynamicRollerShutterIOComponent                                      | Somfy             | 36     | 31     |
+|                        | io:MicroModuleRollerShutterSomfyIOComponent                             | Somfy             | 34     | 24     |
+|                        | io:RollerShutterGenericIOComponent                                      |                   |        |        |
+|                        | io:RollerShutterUnoIOComponent                                          | Somfy             | 34     | 28     |
+|                        | io:RollerShutterVeluxIOComponent                                        |                   |        |        |
+|                        | io:RollerShutterWithBatterySomfyIOComponent                             |                   |        |        |
+|                        | io:RollerShutterWithLowSpeedManagementIOComponent                       | Somfy             |        |        |
+|                        | profalux868:Profalux868RollerShutter                                    | Profalux          | 7      | 6      |
+|                        | rts:RollerShutterRTSComponent                                           | Somfy             |        |        |
+|                        | zigbee:ProfaluxGenericComponent                                         | Profalux          | 14     | 17     |
+|                        | zigbee:RollerShutterGenericComponent                                    | Profalux          | 15     | 27     |
+| Screen                 | io:VerticalInteriorBlindGenericIOComponent                              |                   | 32     | 25     |
+|                        | io:VerticalInteriorBlindVeluxIOComponent                                |                   |        |        |
+|                        | ogp:Blind                                                               | Somfy             | 8      | 25     |
+|                        | rts:BlindRTSComponent                                                   |                   |        |        |
+| Shutter          	     | ogp:Shutter                                                             |                   |        |        |
+| SmokeSensor            | io:SomfySmokeIOSystemSensor                                             | Somfy             |        |        |
+| SwingingShutter        | rts:SwingingShutterRTSComponent                                         |                   |        |        |
+|                        | io:SwingingShutterSomfyIOComponent                                      | Somfy             | 29     | 21     |
+| TemperatureSensor      | io:AtlanticPassAPCOutsideTemperatureSensor                              | Atlantic          |        |        |
+|                        | io:AtlanticPassAPCZoneTemperatureSensor                                 | Atlantic          |        |        |
+|                        | io:TemperatureInCelciusIOSystemDeviceSensor                             |                   |        |        |
+|                        | io:TemperatureIOSystemSensor                                            | Somfy             | 1      | 19     |
+|                        | io:TemperatureMeasurementSensor                                         |                   | 0      | 8      |
+|                        | io:TemperatureSensor                                                    | Somfy             | 5      | 21     |
+|                        | netatmo:NetatmoThermostatTemperatureSensor                              | Legrand Netatmo   | 0      | 8      |
+|                        | netatmo:TemperatureComponent                                            | Legrand Netatmo   |        |        |
+|                        | ogp:TemperatureSensor                                                   | Daikin            |        |        |
+|                        | zigbee:TemperatureSensorComponent                                       |                   |        |        |
+| VenetianBlind          | ogp:VenetianBlind                                                       | Somfy             | 11     | 16     |
+| VentilationSystem      | io:AtlanticHeatRecoveryVentilationIOComponent                           | Atlantic          | 25     | 30     |
+| WaterHeatingSystem     | io:AtlanticDomesticHotWaterProductionIOComponent                        | Atlantic          | 25     | 27     |
+|                        | io:AtlanticDomesticHotWaterProductionV2_AEX_IOComponent                 | Atlantic          | 54     | 55     |
+|                        | io:AtlanticDomesticHotWaterProductionV2_CETHI_V4_IOComponent            | Atlantic          | 54     | 56     |
+|                        | io:AtlanticDomesticHotWaterProductionV2_CE_FLAT_C2_IOComponent          | Atlantic          | 75     | 75     |
+|                        | io:AtlanticDomesticHotWaterProductionV2_CE_S4_IOComponent               | Atlantic          | 75     | 75     |
+|                        | io:AtlanticDomesticHotWaterProductionV2_CV4E_IOComponent                | Atlantic          | 54     | 56     |
+|                        | io:AtlanticDomesticHotWaterProductionV2_SPLIT_IOComponent               | Atlantic          | 54     | 55     |
+|                        | io:AtlanticPassAPCDHWComponent                                          | Atlantic          | 17     | 17     |
+|                        | io:DomesticHotWaterTankComponent                                        |                   | 2      | 9      |
+|                        | modbuslink:AtlanticDomesticHotWaterProductionMBLComponent               | Atlantic, Thermor | 51     | 49     |
+|                        | ogp:DomesticHotWater                                                    | Daikin            | 6      | 45     |
+| WaterSensor            | zigbee:WaterLeakageSensorComponent                                      |                   | 6      | 24     |
+| WeatherSensor          | core:WeatherSystemSensor                                                |                   |        |        |
+| Wifi                   | internal:WifiComponent                                                  |                   |        |        |
+| Window                 | io:WindowOpenerVeluxIOComponent                                         | Velux             |        |        |
+|                        | ogp:Window                                                              | Velux             | 9      | 27     |
+| WindSensor             | netatmo:WindComponent                                                   | Legrand Netatmo   | 0      | 9      |
