@@ -69,7 +69,7 @@ Les équipements WiFi Direct sont les matériels connectés qui ne nécessitent 
 **Notice**<br>
 La connection des équipements avec connections via NaviClim, Navilink est également supportée.
 
-## Caractéristiques
+## Caractéristiques principales
 ### Gestion multi-serveurs
 
 Basé sur une gestion multi-serveurs, le plugin **SomfyUnified** remonte, crée et gère la totalité des commandes et informations disponibles auprès des serveurs enregistrés et configurés par l'utilisateur.
@@ -103,7 +103,7 @@ On trouve actuellement dans l'écosystèmes le contrôle de dispositifs tels que
 
 L'absence de documentation de la part de Somfy sur les commandes des dispositifs rend la syntaxe de ces opérations particulièrement difficile à anticiper et implémenter dans un plugin et ce, à priori.<br>
 
-Afin de s'adapter à une telle diversité de commandes ou données potentielles, le plugin gère les différents équipements à partir de fichiers de configurations propres à chaque équipement regroupés dans une Base de Connaissance (BDC) du plugin.<br>
+Afin de s'adapter à une telle diversité de commandes ou données potentielles, le plugin gère les différents équipements à partir de fichiers de configurations propres à chaque équipement regroupés dans une Base de Configuration (BdC) du plugin.<br>
 
 La liste des équipements dont le fichier de configuration est intégré au plugin est donnée en fin de ce document.
 
@@ -116,7 +116,7 @@ Le plugin **SomfyUnified** est compatible des systèmes fonctionnant sous:<br>
 
 ## Statut de validation du plugin
 
-Compte-tenu de la grande diversité d'équipements susceptibles d'être gérés par le plugin, il est impossible, pour le développeur, d'avoir pu valider tous les types d'équipements.<br>
+Compte-tenu du grand nombre et de la grande diversité d'équipements susceptibles d'être gérés par le plugin, il est impossible, pour le développeur, d'avoir pu valider tous les types d'équipements.<br>
 Les validations se feront donc au fur et à mesure de l'adoption du plugin par les utilisateurs qui accepteront de tenter son intégration.
 
 Compte-tenu de l'état d'avancement, l'état de validation des différentes familles d'équipements est donné dans le tableau suivant:
@@ -140,11 +140,15 @@ Compte-tenu de l'état d'avancement, l'état de validation des différentes fami
 (3) _Atlantic, Sauter (Gen1), Thermor_
 
 
-## Feuille de route
+## Langue
 
-Dans l'état actuel du plugin, les fonctionnalités suivantes sont prévues mais non encore opérationnelles:
-1. Le plugin est en langue EN, la version FR sera disponible dans une version ultérieure.
-2. D'une façon générale avec le plugin SomfyUnified, pas de widgets spécifiques associés aux commandes. Dans certains cas, des widgets dédiés sont appliqués sinon les widgets du core Jeedom s'appliquent.
+Le plugin est en langue EN, la version FR sera disponible dans une version ultérieure.
+
+
+## Widgets et panels
+
+D'une façon générale avec le plugin SomfyUnified, pas de widgets spécifiques associés aux commandes. Dans certains cas, des widgets dédiés sont appliqués sinon les widgets du core Jeedom s'appliquent.
+Des widgets développés spécifiquement pour des commandes complexes sont appliqués aux commandes des équipements gérés par les plugins extension SomfyUnifiedExt1 et SomfyUnifiedExt2.<br>
 
 
 ## Evolution des politiques Somfy et partenaires tiers - Avis de non-responsabilité
@@ -206,13 +210,38 @@ En effet, la suppression d'un équipement peut avoir de nombreuses répercutions
 C'est pour cela que, dans le plugin SomfyUnified, la suppression d'un équipement est laissée uniquement à l'initiative d'une opération réalisée manuellement par l'utilisateur.
 
 
-## FAQ
+## Ajout d'un équipement non encore intégré à la BdC du plugin
+
+Devant gérer plusieurs centaines d’équipements de type très différents, et au lieu de créer des configurations génériques à usage forcément plus limitées, le design du plugin prévoit un paramétrage spécifique et adapté à chaque équipement supporté.
+Tout cela est géré dans une Base de Configuration (BdC) qui doit être mise à jour si un nouvel équipement non encore intégré se présente.
+
+Si votre équipement n'est pas encore intégré à la Base de Configuration (BdC) du plugin:<br>
 
 1. **Mon équipement a été créé mais il n’y a aucune commande qui apparait ?**<br>
-L’équipement n’est pas (encore) intégré dans la base de donnée (BdD) du plugin (voir ci-dessous).<br>
+C'est le cas pour les équipements gérés par l'API Overkiz.<br>
+
 A l’aide de l’explorateur de fichier Jeedom, se rendre dans le répertoire:<br>
 `plugins/SomfyUnified/userData/components/`<br>
-Créer une archive .zip du répertoire **undefined** puis la renommer en y ajoutant .txt à la fin. Envoyer ce fichier créer au concepteur du plugin (en MP) afin que l’équipement puisse être inclus à la BdD du plugin SomfyUnified.
+Créer une archive .zip du répertoire **undefined** puis la renommer en **y ajoutant** .txt à la fin. Envoyer ce fichier créer au concepteur du plugin (en MD) afin que l’équipement puisse être inclus à la BdC du plugin SomfyUnified.
+
+
+2. **Vous obtenez un message INFORMATION *** NEW unknown component detected. Model ID: xxxx → This equipment needs to be included in the plugin DB, please see & follow instructions in plugin documentation.**<br>
+C'est le cas pour les équipements gérés en WiFi Direct.<br>
+
+Transmettre en Messagerie Directe (MD) au développeur le fichier:<br>
+`html/plugins/SomfyUnified/userData/setupData/setupData_cozytouch_wifi.txt`<br>
+
+### NOTICE IMPORTANTE
+
+Les informations ou fichiers demandés pouvent parfois contenir des informations à caractère privé ou confidentiel.
+Par mesures de sécurité, ils devront donc **systématiquement** être transmis en mode Messagerie Directe (MD) qui assure un niveau de confidentialité et permet d'éviter une diffusion générale dans les fils de discussion sur Community.
+
+
+
+## FAQ
+
+1. **Mon équipement a été créé mais il n’y a aucune commande qui apparait ?** ou **Vous obtenez un message INFORMATION *** NEW unknown component detected. Model ID: xxxx ...*<br>
+L’équipement n’est pas (encore) intégré dans la base de donnée (BdD) du plugin (voir ci-dessus).<br>
 
 2. **Je souhaite piloter des équipements controlés par une box qui ne se trouvent pas sur le même réseau local (LAN) que celui qui gère mon Jeedom.**<br>
 C'est le cas d'équipements situés dans une résidence secondaire par exemple. Oui, cela est possible en gérant vos équipements via le serveur CLOUD associé. Dans ce cas, votre box n'apparaitra pas dans le panel "Local IoT Gateways".
