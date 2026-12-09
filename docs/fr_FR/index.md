@@ -242,7 +242,7 @@ Si votre équipement n'est pas encore intégré à la Base de Configuration (BdC
 ## FAQ
 
 1. **Mon équipement a été créé mais il n’y a aucune commande qui apparait ?** ou **Vous obtenez un message INFORMATION *** NEW unknown component detected. Model ID: xxxx ...**<br>
-   L’équipement n’est pas (encore) intégré dans la base de donnée (BdD) du plugin (voir ci-dessus).<br>
+   L’équipement n’est pas (encore) intégré dans la Base de Configuration (BdC) du plugin (voir ci-dessus).<br>
 
 2. **Je souhaite piloter des équipements controlés par une box qui ne se trouvent pas sur le même réseau local (LAN) que celui qui gère mon Jeedom.**<br>
    C'est le cas d'équipements situés dans une résidence secondaire par exemple. Oui, cela est possible en gérant vos équipements via le serveur CLOUD associé. Dans ce cas, votre box n'apparaitra pas dans le panel "Local IoT Gateways".
@@ -262,7 +262,8 @@ A cette date, l'inclusion des équipements suivant (2) a été effectuée:
 | Type Equipement            |  Identifiant Equipement                                                 | Constructeur      |
 | :------------------------- | :---------------------------------------------------------------------- | :---------------- |
 | Gaz Boiler                 | NAEMA 3 Duo 25 (1)                                                      | Atlantic          |
-| Heat Pump                  | HYBRELLIA (1)                                                           | Atlantic          |
+| Heat Pump                  | ALFEA                                                                   | Atlantic          |
+|                            | HYBRELLIA (1)                                                           | Atlantic          |
 |                            | MURAO (3)                                                               | Atlantic          |
 |                            | SHOGUN NAVIZONE                                                         | Atlantic          |
 |                            | TAKAO                                                                   | Atlantic Fujitsu  |
@@ -274,6 +275,8 @@ A cette date, l'inclusion des équipements suivant (2) a été effectuée:
 | Water Heater               | AQUEO (150L & 200L)                                                     | Atlantic          |
 |                            | CALYPSO Split                                                           | Atlantic          |
 |                            | CALYPSO Trineo                                                          | Atlantic          |
+|                            | GUELMA                                                                  | Sauter            |
+|                            | MALICIO                                                                 | Thermor           |
 |                            | PHASY                                                                   | Sauter            |
 |                            | AEROMAX SPLIT 3                                                         | Thermor           |
 |                            | DURALIS Connect                                                         | Thermor           |
