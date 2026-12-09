@@ -218,11 +218,11 @@ Tout cela est géré dans une Base de Configuration (BdC) qui doit être mise à
 Si votre équipement n'est pas encore intégré à la Base de Configuration (BdC) du plugin:<br>
 
 1. **Mon équipement a été créé mais il n’y a aucune commande qui apparait ?**<br>
-C'est le cas pour les équipements gérés par l'API Overkiz.<br>
-<br>
-A l’aide de l’explorateur de fichier Jeedom, se rendre dans le répertoire:<br>
-`plugins/SomfyUnified/userData/components/`<br>
-Créer une archive .zip du répertoire **undefined** puis la renommer en **y ajoutant** .txt à la fin. Envoyer ce fichier créer au concepteur du plugin (en MD) afin que l’équipement puisse être inclus à la BdC du plugin SomfyUnified.
+   C'est le cas pour les équipements gérés par l'API Overkiz.<br>
+
+   A l’aide de l’explorateur de fichier Jeedom, se rendre dans le répertoire:<br>
+   `plugins/SomfyUnified/userData/components/`<br>
+   Créer une archive .zip du répertoire **undefined** puis la renommer en **y ajoutant** .txt à la fin. Envoyer ce fichier créer au concepteur du plugin (en MD) afin que l’équipement puisse être inclus à la BdC du plugin SomfyUnified.
 
 
 2. **Vous obtenez un message INFORMATION *** NEW unknown component detected. Model ID: xxxx → This equipment needs to be included in the plugin DB, please see & follow instructions in plugin documentation.**<br>
