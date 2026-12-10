@@ -147,7 +147,8 @@ Le plugin est en langue EN, la version FR sera disponible dans une version ulté
 
 ## Widgets et panels
 
-D'une façon générale avec le plugin SomfyUnified, pas de widgets spécifiques associés aux commandes. Dans certains cas, des widgets dédiés sont appliqués sinon les widgets du core Jeedom s'appliquent.
+D'une façon générale et sauf exceptions, le plugin SomfyUnified ne fournit pas de widgets spécifiques associés aux commandes.<br>
+Les widgets du core Jeedom s'appliquent.<br>
 Des widgets développés spécifiquement pour des commandes complexes sont appliqués aux commandes des équipements gérés par les plugins extension SomfyUnifiedExt1 et SomfyUnifiedExt2.<br>
 
 
