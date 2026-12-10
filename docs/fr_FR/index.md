@@ -9,7 +9,7 @@
 | _SomfyUnifiedExt1_ | _3.0.0_            |
 | _SomfyUnifiedExt2_ | _1.0.0_            |
 
-_Updated 2026 1209_
+_Updated 2026 1210_
 
 ## Presentation SomfyUnified
 Le plugin **SomfyUnified** est destiné à permettre une interface entre Jeedom et les équipements de l'écosystème Somfy.<br>
@@ -44,7 +44,7 @@ Après avoir été appairés via l’App TaHoma Somfy, ces matériels deviennent
 
 Pour les utilisateurs ou futurs utilisateurs du plugin , je vous invite à vérifier si vos matériels peuvent être ainsi pilotés par Jeedom.
 
-Voir aussi la liste détaillée des équipements déja inclus dans la Base de Configuration (BdC) en fin de cette documentation.
+Voir aussi la liste détaillée des équipements déja inclus dans la Base de Configuration (BdC) dans les chapitres de cette documentation.
 
 ## Presentation SomfyUnifiedExt1 - SomfyUnifiedExt2
 Les plugins **SomfyUnifiedExt1** et **SomfyUnifiedExt2**:<br>
@@ -151,12 +151,6 @@ D'une façon générale avec le plugin SomfyUnified, pas de widgets spécifiques
 Des widgets développés spécifiquement pour des commandes complexes sont appliqués aux commandes des équipements gérés par les plugins extension SomfyUnifiedExt1 et SomfyUnifiedExt2.<br>
 
 
-## Evolution des politiques Somfy et partenaires tiers - Avis de non-responsabilité
-L'entité Jeedom ainsi que le concepteur du plugin **SomfyUnified** et ses extensions ne pourront, en aucun cas et d'aucune manière, être tenus responsables d'une évolution des politiques Somfy et partenaires tiers qui conduirait à :
-- une évolution significative des APIs rendant le plugin inopérant, ou
-- à la suppression de l'accès, par Somfy et/ou partenaires tiers, aux APIs telles qu'elles étaient définies lors de la conception du plugin et de ses extensions.
-
-
 ## Utilisation
 ### API locale Somfy
 
@@ -215,7 +209,7 @@ C'est pour cela que, dans le plugin SomfyUnified, la suppression d'un équipemen
 Devant gérer plusieurs centaines d’équipements de type très différents, et au lieu de créer des configurations génériques à usage forcément plus limité, le design du plugin prévoit un paramétrage spécifique et adapté à chaque équipement supporté.
 Tout cela est géré dans une Base de Configuration (BdC) qui doit être mise à jour si un nouvel équipement non encore intégré se présente.
 
-Si votre équipement n'est pas encore intégré à la Base de Configuration (BdC) du plugin, 2 différents cas peuvent se présenter:<br>
+Si votre équipement n'est pas encore intégré à la Base de Configuration (BdC) du plugin, deux différents cas peuvent se présenter:<br>
 
 1. **Mon équipement a été créé mais il n’y a aucune commande qui apparait ?**<br>
    C'est le cas pour les équipements gérés par l'API Overkiz.<br>
@@ -255,7 +249,7 @@ Si votre équipement n'est pas encore intégré à la Base de Configuration (BdC
    Comme le plugin **SomfyUnified** assure la gestion de tous les serveurs enregistrés, il est possible de gérer ses équipements Somfy TaHoma en local pour profiter de l'avantages mode Cloudless et d'avoir accès également via le serveur CLOUD aux autres équipements non reconnus par votre box TaHoma en local.<br>
 
 
-## Liste des équipements en Base de Configuration (BdC) du plugin (Cozytouch WiFi Direct)
+## Liste des équipements actuellement en Base de Configuration (BdC) du plugin (Cozytouch WiFi Direct)
 
 A cette date, l'inclusion des équipements suivant (2) a été effectuée:
 
@@ -285,7 +279,8 @@ A cette date, l'inclusion des équipements suivant (2) a été effectuée:
 (2) Dans chaque famille, certains modeles uniquement car leur identifiant depand du modele, de la puissance, de la forme, de la couleur, etc ...<br>
 (3) _via Atlantic Cozytouch Hub (Zigbee protocol connected devices)_<br>
 
-## Liste des équipements en Base de Configuration (BdC) du plugin (API Overkiz)
+
+## Liste des équipements actuellement en Base de Configuration (BdC) du plugin (API Overkiz)
 
 A cette date, l'inclusion des équipements suivant a été effectuée:
 
@@ -483,3 +478,23 @@ A cette date, l'inclusion des équipements suivant a été effectuée:
 | Window                 | io:WindowOpenerVeluxIOComponent                                         | Velux             |        |        |
 |                        | ogp:Window                                                              | Velux             | 9      | 27     |
 | WindSensor             | netatmo:WindComponent                                                   | Legrand Netatmo   | 0      | 9      |
+
+
+## Evolution des politiques Somfy et partenaires tiers - Avis de non-responsabilité
+L'entité Jeedom ainsi que le concepteur du plugin **SomfyUnified** et ses extensions ne pourront, en aucun cas et d'aucune manière, être tenus responsables d'une évolution des politiques Somfy et partenaires tiers qui conduirait à :
+- une évolution significative des APIs rendant le plugin inopérant, ou
+- à la suppression de l'accès, par Somfy et/ou partenaires tiers, aux APIs telles qu'elles étaient définies lors de la conception du plugin et de ses extensions.
+
+
+## Mentions légales
+
+Contact
+Le développeur du plugin est joignable par e-mail à l’adresse: adresse disponible à l'achat du plugin
+
+Hébergement (à partir de la version 4.0.0 du plugin)
+La Base de Configuration (BdC) du plugin est stockée sur un dépôt GitHub.
+Son accès transite par un serveur intermédiaire hébergé chez OVH, qui centralise et sécurise les échanges entre le plugin et ce dépôt.
+L'accès à la BdC est limité à la phase initiale de configuration des équipements ou leur mise à jour.
+En dehors de ces phases, le plugin n'accède pas à la BdC et ne communique pas avec le serveur intermédiaire.
+OVH http://www.ovh.com 2 rue Kellermann – 59100 ROUBAIX – France
+Directeur de la publication et webmaster : Eridani78
