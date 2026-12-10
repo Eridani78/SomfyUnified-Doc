@@ -488,10 +488,10 @@ L'entité Jeedom ainsi que le concepteur du plugin **SomfyUnified** et ses exten
 
 ## Mentions légales
 
-Contact
+Contact<br>
 Le développeur du plugin est joignable par e-mail à l’adresse: adresse disponible à l'achat du plugin
 
-Hébergement (à partir de la version 4.0.0 du plugin)
+Hébergement (à partir de la version 4.0.0 du plugin)<br>
 La Base de Configuration (BdC) du plugin est stockée sur un dépôt GitHub.
 Son accès transite par un serveur intermédiaire hébergé chez OVH, qui centralise et sécurise les échanges entre le plugin et ce dépôt.
 L'accès à la BdC est limité à la phase initiale de configuration des équipements ou leur mise à jour.
