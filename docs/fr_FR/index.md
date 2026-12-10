@@ -495,6 +495,6 @@ Hébergement (à partir de la version 4.0.0 du plugin)<br>
 La Base de Configuration (BdC) du plugin est stockée sur un dépôt GitHub.
 Son accès transite par un serveur intermédiaire hébergé chez OVH, qui centralise et sécurise les échanges entre le plugin et ce dépôt.
 L'accès à la BdC est limité à la phase initiale de configuration des équipements ou leur mise à jour.
-En dehors de ces phases, le plugin n'accède pas à la BdC et ne communique pas avec le serveur intermédiaire.
-OVH http://www.ovh.com 2 rue Kellermann – 59100 ROUBAIX – France
+En dehors de ces phases, le plugin n'accède pas à la BdC et ne communique pas avec le serveur intermédiaire.<br>
+OVH http://www.ovh.com 2 rue Kellermann – 59100 ROUBAIX – France<br>
 Directeur de la publication et webmaster : Eridani78
