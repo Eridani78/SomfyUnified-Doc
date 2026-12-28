@@ -43,6 +43,7 @@ _Updated 2026 1210_
 11. [Liste des équipements BdC (API Overkiz)](#11-liste-des-équipements-actuellement-en-base-de-configuration-bdc-du-plugin-api-overkiz)
 12. [Évolution des politiques Somfy et partenaires tiers - Avis de non-responsabilité](#12-évolution-des-politiques-somfy-et-partenaires-tiers---avis-de-non-responsabilité)
 13. [Mentions légales](#13-mentions-légales)
+14. [Protection des données personnelles et RGPD](rgpd.md)
 
 ---
 
@@ -611,3 +612,11 @@ En dehors de ces phases particulières, le plugin n'accède pas à la BdC et ne 
 OVH http://www.ovh.com 2 rue Kellermann – 59100 ROUBAIX – France
 
 Directeur de la publication et webmaster : Eridani78
+
+### Protection des données personnelles et RGPD
+
+Les modalités relatives à la protection des données personnelles,
+au traitement des données et aux droits des utilisateurs sont
+décrites dans le document suivant :
+
+[Consulter les clauses légales et la politique de confidentialité RGPD](rgpd.md).
