@@ -593,30 +593,29 @@ L'entité Jeedom ainsi que le concepteur du plugin **SomfyUnified** et ses exten
 
 ---
 
-## 13. Mentions légales
+## 13. Informations légales
 
 **Contact**
 
-Le développeur du plugin est joignable par e-mail à l’adresse : adresse disponible à l'achat du plugin.
+Le développeur du plugin SomfyUnified est joignable par courrier électronique. L'adresse de contact est communiquée lors de l'acquisition du plugin.
 
 **Hébergement (à partir de la version 4.0.0 du plugin)**
 
-La Base de Configuration (BdC) du plugin est stockée sur un dépôt GitHub.
+La Base de Configuration (BdC) du plugin est stockée sur un dépôt GitHub dédié.
 
 Son accès transite par un serveur intermédiaire hébergé chez OVH, qui centralise et sécurise les échanges entre le plugin et ce dépôt.
 
-L'accès à la BdC est limité à la phase initiale de configuration des équipements ou leur mise à jour.
+L'accès à la BdC est limité aux opérations de configuration initiale des équipements et à leur mise à jour. Aucune communication avec le serveur n'est effectuée par le plugin pendant son fonctionnement normal.
 
-En dehors de ces phases particulières, le plugin n'accède pas à la BdC et ne communique pas avec le serveur intermédiaire.
+**Hébergeur du serveur intermédiaire :**
 
-OVH http://www.ovh.com 2 rue Kellermann – 59100 ROUBAIX – France
+OVH SAS  
+[https://www.ovhcloud.com](https://www.ovhcloud.com)  
+2 rue Kellermann – 59100 Roubaix – France
 
-Directeur de la publication et webmaster : Eridani78
+**Directeur de la publication et webmaster :** Eridani78
 
-### Protection des données personnelles et RGPD
+**Protection des données personnelles**
 
-Les modalités relatives à la protection des données personnelles,
-au traitement des données et aux droits des utilisateurs sont
-décrites dans le document suivant :
+Pour plus d'informations concernant la protection des données personnelles, le fonctionnement des communications avec le serveur SomfyUnified et les mesures de sécurité mises en œuvre, consultez notre [Note d'information relative à la protection des données personnelles (RGPD)](rgpd.md).
 
-[Consulter les clauses légales et la politique de confidentialité RGPD](rgpd.md).
